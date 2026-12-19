@@ -856,7 +856,7 @@ extern const u32 gItemIcon_CharizarditeX[];
 extern const u16 gItemIconPalette_CharizarditeX[];
 extern const u32 gItemIcon_CharizarditeY[];
 extern const u16 gItemIconPalette_CharizarditeY[];
-extern const u32 gItemIcon_Blastoisinite[];
+extern const u32 gItemIcon_Blastoisinite[];f
 extern const u16 gItemIconPalette_Blastoisinite[];
 extern const u32 gItemIcon_Beedrillite[];
 extern const u16 gItemIconPalette_Beedrillite[];
@@ -1036,6 +1036,8 @@ extern const u32 gItemIcon_Glimmoranite[];
 extern const u16 gItemIconPalette_Glimmoranite[];
 extern const u32 gItemIcon_VenusauriteG[];
 extern const u16 gItemIconPalette_VenusauriteG[];
+extern const u32 gItemIcon_CharizarditeG[];
+extern const u16 gItemIconPalette_CharizarditeG[];
 extern const u32 gItemIcon_BlastoisiniteG[];
 extern const u16 gItemIconPalette_BlastoisiniteG[];
 

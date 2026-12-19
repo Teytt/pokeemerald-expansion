@@ -1014,6 +1014,9 @@ const u16 gItemIconPalette_Glimmoranite[] = INCGFX_U16("graphics/items/icon_pale
 const u32 gItemIcon_VenusauriteG[] = INCGFX_U32("graphics/items/icons/venusaurite_g.png", ".4bpp.smol");
 const u16 gItemIconPalette_VenusauriteG[] = INCGFX_U16("graphics/items/icon_palettes/venusaurite_g.pal", ".gbapal");
 
+const u32 gItemIcon_CharizarditeG[] = INCGFX_U32("graphics/items/icons/charizardite_g.png", ".4bpp.smol");
+const u16 gItemIconPalette_CharizarditeG[] = INCGFX_U16("graphics/items/icon_palettes/charizardite_g.pal", ".gbapal");
+
 const u32 gItemIcon_BlastoisiniteG[] = INCGFX_U32("graphics/items/icons/blastoisinite_g.png", ".4bpp.smol");
 const u16 gItemIconPalette_BlastoisiniteG[] = INCGFX_U16("graphics/items/icon_palettes/blastoisinite_g.pal", ".gbapal");
 
