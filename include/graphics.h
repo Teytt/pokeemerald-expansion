@@ -1040,6 +1040,8 @@ extern const u32 gItemIcon_CharizarditeG[];
 extern const u16 gItemIconPalette_CharizarditeG[];
 extern const u32 gItemIcon_BlastoisiniteG[];
 extern const u16 gItemIconPalette_BlastoisiniteG[];
+extern const u32 gItemIcon_Butterfreenite[];
+extern const u16 gItemIconPalette_Butterfreenite[];
 
 // Gems
 extern const u32 gItemIcon_TypeGem[];

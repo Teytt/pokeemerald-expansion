@@ -1020,6 +1020,9 @@ const u16 gItemIconPalette_CharizarditeG[] = INCGFX_U16("graphics/items/icon_pal
 const u32 gItemIcon_BlastoisiniteG[] = INCGFX_U32("graphics/items/icons/blastoisinite_g.png", ".4bpp.smol");
 const u16 gItemIconPalette_BlastoisiniteG[] = INCGFX_U16("graphics/items/icon_palettes/blastoisinite_g.pal", ".gbapal");
 
+const u32 gItemIcon_Butterfreenite[] = INCGFX_U32("graphics/items/icons/butterfreenite.png", ".4bpp.smol");
+const u16 gItemIconPalette_Butterfreenite[] = INCGFX_U16("graphics/items/icon_palettes/butterfreenite.pal", ".gbapal");
+
 // Gems
 
 const u32 gItemIcon_TypeGem[] = INCGFX_U32("graphics/items/icons/type_gem.png", ".4bpp.smol");
