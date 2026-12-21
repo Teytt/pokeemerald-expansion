@@ -1044,6 +1044,8 @@ extern const u32 gItemIcon_Butterfreenite[];
 extern const u16 gItemIconPalette_Butterfreenite[];
 extern const u32 gItemIcon_Machampite[];
 extern const u16 gItemIconPalette_Machampite[];
+extern const u32 gItemIcon_GengariteG[];
+extern const u16 gItemIconPalette_GengariteG[];
 
 // Gems
 extern const u32 gItemIcon_TypeGem[];

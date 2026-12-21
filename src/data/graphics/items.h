@@ -1026,6 +1026,9 @@ const u16 gItemIconPalette_Butterfreenite[] = INCGFX_U16("graphics/items/icon_pa
 const u32 gItemIcon_Machampite[] = INCGFX_U32("graphics/items/icons/machampite.png", ".4bpp.smol");
 const u16 gItemIconPalette_Machampite[] = INCGFX_U16("graphics/items/icon_palettes/machampite.pal", ".gbapal");
 
+const u32 gItemIcon_GengariteG[] = INCGFX_U32("graphics/items/icons/gengarite_g.png", ".4bpp.smol");
+const u16 gItemIconPalette_GengariteG[] = INCGFX_U16("graphics/items/icon_palettes/gengarite_g.pal", ".gbapal");
+
 // Gems
 
 const u32 gItemIcon_TypeGem[] = INCGFX_U32("graphics/items/icons/type_gem.png", ".4bpp.smol");

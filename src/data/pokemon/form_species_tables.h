@@ -389,6 +389,7 @@ static const u16 sGengarFormSpeciesIdTable[] = {
     SPECIES_GENGAR,
 #if P_MEGA_EVOLUTIONS
     SPECIES_GENGAR_MEGA,
+    SPECIES_GENGAR_MEGA_G,
 #endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_GENGAR_GMAX,
