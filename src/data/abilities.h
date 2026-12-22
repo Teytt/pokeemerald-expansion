@@ -2562,4 +2562,11 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .name = _("Special Order"),
         .description = COMPOUND_STRING("Unimplemented."),
     },
+
+    [ABILITY_FOAM_BURST] =
+    {
+        .name = _("Foam Burst"),
+        .description = COMPOUND_STRING("Lowers others' Speed if hit."),
+        .aiRating = 3,
+    },
 };

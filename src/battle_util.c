@@ -4097,6 +4097,7 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
             }
             break;
         case ABILITY_COTTON_DOWN:
+        case ABILITY_FOAM_BURST:
             if (IsBattlerTurnDamaged(battler, EXCLUDING_SUBSTITUTES))
             {
                 gEffectBattler = gBattlerAbility = battler;
