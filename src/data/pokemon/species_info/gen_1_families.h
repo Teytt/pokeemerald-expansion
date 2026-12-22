@@ -20441,9 +20441,9 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
         .bodyColor = BODY_COLOR_BLACK,
         .speciesName = _("Snorlax"),
     #if P_MODIFIED_MEGA_CRIES
-        .cryId = CRY_KINGLER,
+        .cryId = CRY_SNORLAX,
     #else
-        .cryId = CRY_KINGLER,
+        .cryId = CRY_SNORLAX,
     #endif // P_MODIFIED_MEGA_CRIES
         .natDexNum = NATIONAL_DEX_SNORLAX,
         .categoryName = _("Sleeping"),

@@ -1038,6 +1038,9 @@ const u16 gItemIconPalette_Laprasite[] = INCGFX_U16("graphics/items/icon_palette
 const u32 gItemIcon_Snorlaxite[] = INCGFX_U32("graphics/items/icons/snorlaxite.png", ".4bpp.smol");
 const u16 gItemIconPalette_Snorlaxite[] = INCGFX_U16("graphics/items/icon_palettes/snorlaxite.pal", ".gbapal");
 
+const u32 gItemIcon_Garbodorite[] = INCGFX_U32("graphics/items/icons/garbodorite.png", ".4bpp.smol");
+const u16 gItemIconPalette_Garbodorite[] = INCGFX_U16("graphics/items/icon_palettes/garbodorite.pal", ".gbapal");
+
 // Gems
 
 const u32 gItemIcon_TypeGem[] = INCGFX_U32("graphics/items/icons/type_gem.png", ".4bpp.smol");
