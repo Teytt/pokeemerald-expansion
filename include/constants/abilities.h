@@ -346,6 +346,7 @@ enum __attribute__((packed)) Ability
 
     // Custom Abilities
     ABILITY_FOAM_BURST = ABILITIES_COUNT_GEN9,
+    ABILITY_NATURES_TUNE = 322,
     ABILITIES_COUNT_CUSTOM,
     ABILITIES_COUNT = ABILITIES_COUNT_CUSTOM,
 };

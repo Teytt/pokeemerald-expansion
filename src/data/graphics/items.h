@@ -1044,6 +1044,9 @@ const u16 gItemIconPalette_Garbodorite[] = INCGFX_U16("graphics/items/icon_palet
 const u32 gItemIcon_Melmetite[] = INCGFX_U32("graphics/items/icons/melmetite.png", ".4bpp.smol");
 const u16 gItemIconPalette_Melmetite[] = INCGFX_U16("graphics/items/icon_palettes/melmetite.pal", ".gbapal");
 
+const u32 gItemIcon_Rillaboomite[] = INCGFX_U32("graphics/items/icons/rillaboomite.png", ".4bpp.smol");
+const u16 gItemIconPalette_Rillaboomite[] = INCGFX_U16("graphics/items/icon_palettes/rillaboomite.pal", ".gbapal");
+
 // Gems
 
 const u32 gItemIcon_TypeGem[] = INCGFX_U32("graphics/items/icons/type_gem.png", ".4bpp.smol");

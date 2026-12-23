@@ -2569,4 +2569,11 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("Lowers others' Speed if hit."),
         .aiRating = 3,
     },
+
+    [ABILITY_NATURES_TUNE] =
+    {
+        .name = _("Nature's Tune"),
+        .description = COMPOUND_STRING("Sound moves become Grass."),
+        .aiRating = 5,
+    },
 };
