@@ -2131,6 +2131,9 @@ static const u16 sRillaboomFormSpeciesIdTable[] = {
 #if P_FAMILY_SCORBUNNY
 static const u16 sCinderaceFormSpeciesIdTable[] = {
     SPECIES_CINDERACE,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_CINDERACE_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_CINDERACE_GMAX,
 #endif
