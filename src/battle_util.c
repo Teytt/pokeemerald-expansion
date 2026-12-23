@@ -7575,6 +7575,7 @@ static inline uq4_12_t GetAttackerAbilitiesModifier(enum BattlerId battlerAtk, u
             return UQ_4_12(1.25);
         break;
     case ABILITY_SNIPER:
+    case ABILITY_MARKSMANSHIP:
         if (isCrit)
             return UQ_4_12(1.5);
         break;
@@ -8045,6 +8046,7 @@ s32 CalcCritChanceStage(struct DamageContext *ctx)
                     + GetHoldEffectCritChanceIncrease(ctx->battlerAtk, ctx->holdEffects[ctx->battlerAtk])
                     + ((B_AFFECTION_MECHANICS == TRUE && GetBattlerAffectionHearts(ctx->battlerAtk) == AFFECTION_FIVE_HEARTS) ? 2 : 0)
                     + (ctx->abilities[ctx->battlerAtk] == ABILITY_SUPER_LUCK ? 1 : 0)
+                    + (ctx->abilities[ctx->battlerAtk] == ABILITY_MARKSMANSHIP ? 1 : 0)
                     + gBattleMons[ctx->battlerAtk].volatiles.bonusCritStages;
 
         if (critChance >= ARRAY_COUNT(sCriticalHitOdds))
@@ -8098,6 +8100,9 @@ s32 CalcCritChanceStageGen1(struct DamageContext *ctx)
         critChance *= 4 * holdEffectCritStage;
 
     if (ctx->abilities[ctx->battlerAtk] == ABILITY_SUPER_LUCK)
+        critChance *= 4;
+
+    if (ctx->abilities[ctx->battlerAtk] == ABILITY_MARKSMANSHIP)
         critChance *= 4;
 
     if (critChance > 255)

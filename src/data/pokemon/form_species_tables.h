@@ -2144,6 +2144,9 @@ static const u16 sCinderaceFormSpeciesIdTable[] = {
 #if P_FAMILY_SOBBLE
 static const u16 sInteleonFormSpeciesIdTable[] = {
     SPECIES_INTELEON,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_INTELEON_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_INTELEON_GMAX,
 #endif
