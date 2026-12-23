@@ -1054,6 +1054,8 @@ extern const u32 gItemIcon_Snorlaxite[];
 extern const u16 gItemIconPalette_Snorlaxite[];
 extern const u32 gItemIcon_Garbodorite[];
 extern const u16 gItemIconPalette_Garbodorite[];
+extern const u32 gItemIcon_Melmetite[];
+extern const u16 gItemIconPalette_Melmetite[];
 
 // Gems
 extern const u32 gItemIcon_TypeGem[];

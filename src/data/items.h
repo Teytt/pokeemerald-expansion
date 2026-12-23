@@ -7487,6 +7487,24 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_Garbodorite,
     },
 
+    [ITEM_MELMETITE] =
+    {
+        .name = ITEM_NAME("Melmetite"),
+        .price = 0,
+        .holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "This stone enables\n"
+            "Melmet to Mega\n"
+            "Evolve in battle."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_MEGA_STONE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Melmetite,
+        .iconPalette = gItemIconPalette_Melmetite,
+    },
+
 // Gems
 #if I_PRICE >= GEN_9
     #define GEM_PRICE 15000

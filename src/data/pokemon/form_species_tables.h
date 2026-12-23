@@ -2105,6 +2105,9 @@ static const u16 sZeraoraFormSpeciesIdTable[] = {
 #if P_FAMILY_MELTAN
 static const u16 sMelmetalFormSpeciesIdTable[] = {
     SPECIES_MELMETAL,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_MELMETAL_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_MELMETAL_GMAX,
 #endif
