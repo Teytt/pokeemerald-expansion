@@ -1062,6 +1062,8 @@ extern const u32 gItemIcon_Cinderacite[];
 extern const u16 gItemIconPalette_Cinderacite[];
 extern const u32 gItemIcon_Inteleonite[];
 extern const u16 gItemIconPalette_Inteleonite[];
+extern const u32 gItemIcon_Corviknightite[];
+extern const u16 gItemIconPalette_Corviknightite[];
 
 // Gems
 extern const u32 gItemIcon_TypeGem[];

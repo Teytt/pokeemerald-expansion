@@ -1053,6 +1053,9 @@ const u16 gItemIconPalette_Cinderacite[] = INCGFX_U16("graphics/items/icon_palet
 const u32 gItemIcon_Inteleonite[] = INCGFX_U32("graphics/items/icons/inteleonite.png", ".4bpp.smol");
 const u16 gItemIconPalette_Inteleonite[] = INCGFX_U16("graphics/items/icon_palettes/inteleonite.pal", ".gbapal");
 
+const u32 gItemIcon_Corviknightite[] = INCGFX_U32("graphics/items/icons/corviknightite.png", ".4bpp.smol");
+const u16 gItemIconPalette_Corviknightite[] = INCGFX_U16("graphics/items/icon_palettes/corviknightite.pal", ".gbapal");
+
 // Gems
 
 const u32 gItemIcon_TypeGem[] = INCGFX_U32("graphics/items/icons/type_gem.png", ".4bpp.smol");
