@@ -2814,6 +2814,9 @@ static void SetBattlerStatStagesForSwitchin(enum BattlerId battler, enum Battler
     case ABILITY_DAUNTLESS_SHIELD:
         gBattleMons[battler].statStages[STAT_DEF] += 1;
         break;
+    case ABILITY_SPECIAL_ORDER:
+        gBattleMons[battler].statStages[STAT_SPATK] += 1;
+        break;
     case ABILITY_DOWNLOAD:
         gBattleMons[battler].statStages[GetDownloadStat(battler)] += 1;
         break;

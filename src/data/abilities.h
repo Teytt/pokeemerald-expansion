@@ -2560,7 +2560,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_SPECIAL_ORDER] =
     {
         .name = _("Special Order"),
-        .description = COMPOUND_STRING("Unimplemented."),
+        .description = COMPOUND_STRING("Raises Sp. Atk on entry."),
     },
 
     [ABILITY_FOAM_BURST] =
