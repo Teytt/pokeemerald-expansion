@@ -1078,6 +1078,8 @@ extern const u32 gItemIcon_Sandacondite[];
 extern const u16 gItemIconPalette_Sandacondite[];
 extern const u32 gItemIcon_Toxtricite[];
 extern const u16 gItemIconPalette_Toxtricite[];
+extern const u32 gItemIcon_Centiskorchite[];
+extern const u16 gItemIconPalette_Centiskorchite[];
 
 // Gems
 extern const u32 gItemIcon_TypeGem[];

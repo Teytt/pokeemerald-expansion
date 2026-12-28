@@ -2275,6 +2275,9 @@ static const u16 sToxtricityFormSpeciesIdTable[] = {
 #if P_FAMILY_SIZZLIPEDE
 static const u16 sCentiskorchFormSpeciesIdTable[] = {
     SPECIES_CENTISKORCH,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_CENTISKORCH_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_CENTISKORCH_GMAX,
 #endif
