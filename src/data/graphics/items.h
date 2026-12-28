@@ -1074,6 +1074,9 @@ const u16 gItemIconPalette_Appletunite[] = INCGFX_U16("graphics/items/icon_palet
 const u32 gItemIcon_Sandacondite[] = INCGFX_U32("graphics/items/icons/sandacondite.png", ".4bpp.smol");
 const u16 gItemIconPalette_Sandacondite[] = INCGFX_U16("graphics/items/icon_palettes/sandacondite.pal", ".gbapal");
 
+const u32 gItemIcon_Toxtricite[] = INCGFX_U32("graphics/items/icons/toxtricite.png", ".4bpp.smol");
+const u16 gItemIconPalette_Toxtricite[] = INCGFX_U16("graphics/items/icon_palettes/toxtricite.pal", ".gbapal");
+
 // Gems
 
 const u32 gItemIcon_TypeGem[] = INCGFX_U32("graphics/items/icons/type_gem.png", ".4bpp.smol");

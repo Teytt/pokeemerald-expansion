@@ -2256,6 +2256,12 @@ static const u16 sCramorantFormSpeciesIdTable[] = {
 static const u16 sToxtricityFormSpeciesIdTable[] = {
     SPECIES_TOXTRICITY_AMPED,
     SPECIES_TOXTRICITY_LOW_KEY,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_TOXTRICITY_AMPED_MEGA,
+#endif
+#if P_MEGA_EVOLUTIONS
+    SPECIES_TOXTRICITY_LOW_KEY_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_TOXTRICITY_AMPED_GMAX,
 #endif
