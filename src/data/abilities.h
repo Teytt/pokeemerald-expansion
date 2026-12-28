@@ -2584,4 +2584,11 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .aiRating = 4,
     },
 
+    [ABILITY_GRAVITY_PULSE] =
+    {
+        .name = _("Gravity Pulse"),
+        .description = COMPOUND_STRING("Summons gravity."),
+        .aiRating = 8,
+    },
+
 };

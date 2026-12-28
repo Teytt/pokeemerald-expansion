@@ -196,6 +196,7 @@ struct FieldTimer
     u8 terrainTimer;
     u8 terrainTimerTotal;
     u8 gravityTimer;
+    u8 gravityTimerTotal;
     u8 fairyLockTimer;
 };
 

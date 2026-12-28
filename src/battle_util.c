@@ -2005,6 +2005,23 @@ bool32 TryChangeBattleTerrain(enum BattlerId battler, enum BattleTerrain terrain
     return FALSE;
 }
 
+bool32 TryApplyGravity(enum BattlerId battler)
+{
+    if (gFieldTimers.gravityTimer != 0)
+        return FALSE;
+
+    gFieldStatuses |= STATUS_FIELD_GRAVITY;
+    gFieldTimers.gravityTimer = 5;
+    gFieldTimers.gravityTimerTotal = gFieldTimers.gravityTimer;
+    // gBattleCommunication[MULTISTRING_CHOOSER] = B_MSG_GRAVITY_START;
+    gBattleScripting.battler = battler;
+
+    for (enum BattlerId i = 0; i < gBattlersCount; i++)
+        gBattleMons[i].volatiles.gravityAbilityDone = FALSE;
+
+    return TRUE;
+}
+
 static void ForewarnChooseMove(enum BattlerId battler)
 {
     struct Forewarn {
@@ -3464,6 +3481,16 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
                     effect++;
                 }
             }
+            break;
+        case ABILITY_GRAVITY_PULSE:
+            if (!shouldAbilityTrigger)
+                break;
+            if (TryApplyGravity(battler))
+            {
+                BattleScriptCall(BattleScript_GravityPulseActivates);
+                effect++;
+            }
+            break;
         default:
             break;
         }

@@ -2170,6 +2170,9 @@ static const u16 sCorviknightFormSpeciesIdTable[] = {
 #if P_FAMILY_BLIPBUG
 static const u16 sOrbeetleFormSpeciesIdTable[] = {
     SPECIES_ORBEETLE,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_ORBEETLE_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_ORBEETLE_GMAX,
 #endif

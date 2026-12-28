@@ -532,6 +532,8 @@ extern const u8 BattleScript_WildBattleVictory[];
 extern const u8 BattleScript_BelchFails[];
 extern const u8 BattleScript_MegaSolActivatesTwoTurnMove[];
 
+extern const u8 BattleScript_GravityPulseActivates[];
+
 // zmoves
 extern const u8 BattleScript_ZMoveActivateDamaging[];
 extern const u8 BattleScript_ZMoveActivateStatus[];
