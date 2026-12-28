@@ -2196,6 +2196,9 @@ static const u16 sDrednawFormSpeciesIdTable[] = {
 #if P_FAMILY_ROLYCOLY
 static const u16 sCoalossalFormSpeciesIdTable[] = {
     SPECIES_COALOSSAL,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_COALOSSAL_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_COALOSSAL_GMAX,
 #endif

@@ -7613,6 +7613,24 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_Drednawite,
     },
 
+    [ITEM_COALOSSALITE] =
+    {
+        .name = ITEM_NAME("Coalossalite"),
+        .price = 0,
+        .holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "This stone enables\n"
+            "Coalossal to Mega\n"
+            "Evolve in battle."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_MEGA_STONE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Coalossalite,
+        .iconPalette = gItemIconPalette_Coalossalite,
+    },
+
 // Gems
 #if I_PRICE >= GEN_9
     #define GEM_PRICE 15000
