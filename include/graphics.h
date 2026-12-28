@@ -1074,6 +1074,8 @@ extern const u32 gItemIcon_Flapplite[];
 extern const u16 gItemIconPalette_Flapplite[];
 extern const u32 gItemIcon_Appletunite[];
 extern const u16 gItemIconPalette_Appletunite[];
+extern const u32 gItemIcon_Sandacondite[];
+extern const u16 gItemIconPalette_Sandacondite[];
 
 // Gems
 extern const u32 gItemIcon_TypeGem[];

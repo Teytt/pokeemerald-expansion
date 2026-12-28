@@ -2233,6 +2233,9 @@ static const u16 sAppletunFormSpeciesIdTable[] = {
 #if P_FAMILY_SILICOBRA
 static const u16 sSandacondaFormSpeciesIdTable[] = {
     SPECIES_SANDACONDA,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_SANDACONDA_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_SANDACONDA_GMAX,
 #endif
