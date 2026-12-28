@@ -2302,6 +2302,9 @@ static const u16 sPolteageistFormSpeciesIdTable[] = {
 #if P_FAMILY_HATENNA
 static const u16 sHattereneFormSpeciesIdTable[] = {
     SPECIES_HATTERENE,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_HATTERENE_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_HATTERENE_GMAX,
 #endif
