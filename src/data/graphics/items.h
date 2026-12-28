@@ -1083,6 +1083,9 @@ const u16 gItemIconPalette_Centiskorchite[] = INCGFX_U16("graphics/items/icon_pa
 const u32 gItemIcon_Hatterenite[] = INCGFX_U32("graphics/items/icons/hatterenite.png", ".4bpp.smol");
 const u16 gItemIconPalette_Hatterenite[] = INCGFX_U16("graphics/items/icon_palettes/hatterenite.pal", ".gbapal");
 
+const u32 gItemIcon_Grimmsnarlite[] = INCGFX_U32("graphics/items/icons/grimmsnarlite.png", ".4bpp.smol");
+const u16 gItemIconPalette_Grimmsnarlite[] = INCGFX_U16("graphics/items/icon_palettes/grimmsnarlite.pal", ".gbapal");
+
 // Gems
 
 const u32 gItemIcon_TypeGem[] = INCGFX_U32("graphics/items/icons/type_gem.png", ".4bpp.smol");

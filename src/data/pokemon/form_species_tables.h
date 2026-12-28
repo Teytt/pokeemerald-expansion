@@ -2315,6 +2315,9 @@ static const u16 sHattereneFormSpeciesIdTable[] = {
 #if P_FAMILY_IMPIDIMP
 static const u16 sGrimmsnarlFormSpeciesIdTable[] = {
     SPECIES_GRIMMSNARL,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_GRIMMSNARL_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_GRIMMSNARL_GMAX,
 #endif
