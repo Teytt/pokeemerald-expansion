@@ -2183,6 +2183,9 @@ static const u16 sOrbeetleFormSpeciesIdTable[] = {
 #if P_FAMILY_CHEWTLE
 static const u16 sDrednawFormSpeciesIdTable[] = {
     SPECIES_DREDNAW,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_DREDNAW_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_DREDNAW_GMAX,
 #endif

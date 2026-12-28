@@ -1059,6 +1059,9 @@ const u16 gItemIconPalette_Corviknightite[] = INCGFX_U16("graphics/items/icon_pa
 const u32 gItemIcon_Orbeetlite[] = INCGFX_U32("graphics/items/icons/orbeetlite.png", ".4bpp.smol");
 const u16 gItemIconPalette_Orbeetlite[] = INCGFX_U16("graphics/items/icon_palettes/orbeetlite.pal", ".gbapal");
 
+const u32 gItemIcon_Drednawite[] = INCGFX_U32("graphics/items/icons/drednawite.png", ".4bpp.smol");
+const u16 gItemIconPalette_Drednawite[] = INCGFX_U16("graphics/items/icon_palettes/drednawite.pal", ".gbapal");
+
 // Gems
 
 const u32 gItemIcon_TypeGem[] = INCGFX_U32("graphics/items/icons/type_gem.png", ".4bpp.smol");
