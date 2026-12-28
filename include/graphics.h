@@ -1070,6 +1070,10 @@ extern const u32 gItemIcon_Drednawite[];
 extern const u16 gItemIconPalette_Drednawite[];
 extern const u32 gItemIcon_Coalossalite[];
 extern const u16 gItemIconPalette_Coalossalite[];
+extern const u32 gItemIcon_Flapplite[];
+extern const u16 gItemIconPalette_Flapplite[];
+extern const u32 gItemIcon_Appletunite[];
+extern const u16 gItemIconPalette_Appletunite[];
 
 // Gems
 extern const u32 gItemIcon_TypeGem[];

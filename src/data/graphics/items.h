@@ -1065,6 +1065,12 @@ const u16 gItemIconPalette_Drednawite[] = INCGFX_U16("graphics/items/icon_palett
 const u32 gItemIcon_Coalossalite[] = INCGFX_U32("graphics/items/icons/coalossalite.png", ".4bpp.smol");
 const u16 gItemIconPalette_Coalossalite[] = INCGFX_U16("graphics/items/icon_palettes/coalossalite.pal", ".gbapal");
 
+const u32 gItemIcon_Flapplite[] = INCGFX_U32("graphics/items/icons/flapplite.png", ".4bpp.smol");
+const u16 gItemIconPalette_Flapplite[] = INCGFX_U16("graphics/items/icon_palettes/flapplite.pal", ".gbapal");
+
+const u32 gItemIcon_Appletunite[] = INCGFX_U32("graphics/items/icons/appletunite.png", ".4bpp.smol");
+const u16 gItemIconPalette_Appletunite[] = INCGFX_U16("graphics/items/icon_palettes/appletunite.pal", ".gbapal");
+
 // Gems
 
 const u32 gItemIcon_TypeGem[] = INCGFX_U32("graphics/items/icons/type_gem.png", ".4bpp.smol");
