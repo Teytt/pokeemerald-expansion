@@ -2414,6 +2414,9 @@ static const struct FormChange sZamazentaFormChangeTable[] =
 #if P_FAMILY_KUBFU
 static const struct FormChange sUrshifuSingleStrikeFormChangeTable[] =
 {
+#if P_MEGA_EVOLUTIONS
+    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM,    SPECIES_URSHIFU_SINGLE_STRIKE_MEGA, ITEM_URSHIFITE},
+#endif
 #if P_GIGANTAMAX_FORMS
     {FORM_CHANGE_BATTLE_GIGANTAMAX, SPECIES_URSHIFU_SINGLE_STRIKE_GMAX},
 #endif
@@ -2424,6 +2427,9 @@ static const struct FormChange sUrshifuSingleStrikeFormChangeTable[] =
 
 static const struct FormChange sUrshifuRapidStrikeFormChangeTable[] =
 {
+#if P_MEGA_EVOLUTIONS
+    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM,    SPECIES_URSHIFU_RAPID_STRIKE_MEGA, ITEM_URSHIFITE},
+#endif
 #if P_GIGANTAMAX_FORMS
     {FORM_CHANGE_BATTLE_GIGANTAMAX, SPECIES_URSHIFU_RAPID_STRIKE_GMAX},
 #endif
