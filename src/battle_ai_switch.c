@@ -1798,6 +1798,14 @@ static u32 GetSwitchinRecurringHealing(enum BattlerId battler)
             healing = 1;
         recurringHealing += healing;
     }
+
+    if (ability == ABILITY_ENDLESS_CREAM)
+    {
+        u32 healing = maxHP / 16;
+        if (healing == 0)
+            healing = 1;
+        recurringHealing += healing;
+    }
     return recurringHealing;
 }
 

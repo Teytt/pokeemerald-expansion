@@ -7757,6 +7757,24 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_Grimmsnarlite,
     },
 
+    [ITEM_ALCREMITE] =
+    {
+        .name = ITEM_NAME("Alcremite"),
+        .price = 0,
+        .holdEffect = HOLD_EFFECT_MEGA_STONE,
+        .description = COMPOUND_STRING(
+            "This stone enables\n"
+            "Alcremie to Mega\n"
+            "Evolve in battle."),
+        .pocket = POCKET_ITEMS,
+        .sortType = ITEM_TYPE_MEGA_STONE,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .flingPower = 80,
+        .iconPic = gItemIcon_Alcremite,
+        .iconPalette = gItemIconPalette_Alcremite,
+    },
+
 // Gems
 #if I_PRICE >= GEN_9
     #define GEM_PRICE 15000

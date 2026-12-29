@@ -488,6 +488,27 @@ static bool32 HandleEndTurnIngrain(struct BattleCalcValues *cv, enum BattlerId b
     return effect;
 }
 
+static bool32 HandleEndTurnEndlessCream(struct BattleCalcValues *cv, enum BattlerId battler)
+{
+    bool32 effect = FALSE;
+
+    enum Ability ability = cv->abilities[battler];
+
+    gBattleStruct->eventState.endTurnBattler++;
+
+    if (ability == ABILITY_ENDLESS_CREAM && IsBattlerPresent(battler))
+    {
+        if (!IsBattlerAtMaxHp(battler) && !gBattleMons[battler].volatiles.healBlockTimer)
+        {
+            SetHealAmount(battler, GetNonDynamaxMaxHP(battler) / 16);
+            BattleScriptCall(BattleScript_EndlessCreamActivates);
+            effect = TRUE;
+        }
+    }
+
+    return effect;
+}
+
 static bool32 HandleEndTurnLeechSeed(struct BattleCalcValues *cv, enum BattlerId battler)
 {
     bool32 effect = FALSE;
@@ -1585,6 +1606,7 @@ static bool32 (*const sEndTurnEffectHandlers[])(struct BattleCalcValues *cv, enu
     [ENDTURN_SEND_OUT_REPLACEMENTS_2] = HandleEndTurnSendOutReplacements,
     [ENDTURN_AQUA_RING] = HandleEndTurnAquaRing,
     [ENDTURN_INGRAIN] = HandleEndTurnIngrain,
+    [ENDTURN_ENDLESS_CREAM] = HandleEndTurnEndlessCream,
     [ENDTURN_LEECH_SEED] = HandleEndTurnLeechSeed,
     [ENDTURN_POISON] = HandleEndTurnPoison,
     [ENDTURN_BURN] = HandleEndTurnBurn,

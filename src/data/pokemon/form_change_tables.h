@@ -2315,6 +2315,9 @@ static const struct FormChange sGrimmsnarlFormChangeTable[] =
 #if P_FAMILY_MILCERY
 static const struct FormChange sAlcremieFormChangeTable[] =
 {
+#if P_MEGA_EVOLUTIONS
+    {FORM_CHANGE_BATTLE_MEGA_EVOLUTION_ITEM,    SPECIES_ALCREMIE_MEGA, ITEM_ALCREMITE},
+#endif
 #if P_GIGANTAMAX_FORMS
     {FORM_CHANGE_BATTLE_GIGANTAMAX, SPECIES_ALCREMIE_GMAX},
 #endif

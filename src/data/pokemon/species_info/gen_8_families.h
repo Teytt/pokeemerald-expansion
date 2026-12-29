@@ -6179,6 +6179,69 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
     [SPECIES_ALCREMIE_RIBBON_RUBY_SWIRL]        = ALCREMIE_REGULAR_SPECIES_INFO(Ribbon,     RubySwirl,    BODY_COLOR_YELLOW),
     [SPECIES_ALCREMIE_RIBBON_CARAMEL_SWIRL]     = ALCREMIE_REGULAR_SPECIES_INFO(Ribbon,     CaramelSwirl, BODY_COLOR_BROWN),
     [SPECIES_ALCREMIE_RIBBON_RAINBOW_SWIRL]     = ALCREMIE_REGULAR_SPECIES_INFO(Ribbon,     RainbowSwirl, BODY_COLOR_YELLOW),
+#if P_MEGA_EVOLUTIONS
+    [SPECIES_ALCREMIE_MEGA] =
+    {
+        .baseHP        = 65,
+        .baseAttack    = 60,
+        .baseDefense   = 128,
+        .baseSpeed     = 64,
+        .baseSpAttack  = 117,
+        .baseSpDefense = 161,
+        .types = MON_TYPES(TYPE_FAIRY),
+        .catchRate = 100,
+        .expYield = 173,
+        .evYield_SpDefense = 2,
+        .genderRatio = MON_FEMALE,
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY, EGG_GROUP_AMORPHOUS),
+        .abilities = { ABILITY_ENDLESS_CREAM, ABILITY_ENDLESS_CREAM, ABILITY_ENDLESS_CREAM },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Alcremie"),
+    #if P_MODIFIED_MEGA_CRIES
+        .cryId = CRY_ALCREMIE,
+    #else
+        .cryId = CRY_ALCREMIE,
+    #endif // P_MODIFIED_MEGA_CRIES
+        .natDexNum = NATIONAL_DEX_ALCREMIE,
+        .categoryName = _("Cream"),
+        .height = 3,
+        .weight = 5,
+        .description = COMPOUND_STRING(
+            "It launches swarms of missiles,\n"
+            "each made of cream and loaded with\n"
+            "100,000 kilocalories. Get hit by one of\n"
+            "these, and your head will swim."),
+        .pokemonScale = 530,
+        .pokemonOffset = 13,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_AlcremieGmax,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        //.frontAnimId = ANIM_V_SQUISH_AND_BOUNCE,
+        .backPic = gMonBackPic_AlcremieGmax,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 8,
+        //.backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_AlcremieGmax,
+        .shinyPalette = gMonShinyPalette_AlcremieGmax,
+        .iconSprite = gMonIcon_AlcremieGmax,
+        .iconPalIndex = 1,
+        .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
+        SHADOW(-1, 12, SHADOW_SIZE_XL_BATTLE_ONLY)
+        FOOTPRINT(Alcremie)
+        .isMegaEvolution = TRUE,
+        .levelUpLearnset = sAlcremieLevelUpLearnset,
+        .teachableLearnset = sAlcremieTeachableLearnset,
+        .formSpeciesIdTable = sAlcremieFormSpeciesIdTable,
+        .formChangeTable = sAlcremieFormChangeTable,
+    },
+#endif //P_MEGA_EVOLUTIONS
+
 #if P_GIGANTAMAX_FORMS
     [SPECIES_ALCREMIE_GMAX] =
     {
