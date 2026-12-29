@@ -5012,9 +5012,10 @@ BattleScript_BelchFails::
 BattleScript_GravityPulseActivates::
 	pause B_WAIT_TIME_SHORT
 	call BattleScript_AbilityPopUp
+	playmoveanimation MOVE_GRAVITY, BS_ABILITY_BATTLER, BS_TARGET
+	waitanimation
 	printstring STRINGID_GRAVITYINTENSIFIED
 	waitmessage B_WAIT_TIME_LONG
-	playanimation BS_SCRIPTING, B_ANIM_RESTORE_BG
 	return
 
 BattleScript_EndlessCreamActivates::
@@ -5025,4 +5026,11 @@ BattleScript_EndlessCreamActivates::
 	waitanimation
 	healthbarupdate BS_ATTACKER
 	datahpupdate BS_ATTACKER, ASSURANCE_DOUBLE
+	return
+
+BattleScript_LandscaperActivates::
+	call BattleScript_AbilityPopUp
+	printstring STRINGID_LANDSCAPERACTIVATES
+	waitmessage B_WAIT_TIME_LONG
+	call BattleScript_ActivateTeraformZero_RemoveTerrain
 	return

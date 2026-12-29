@@ -2595,7 +2595,14 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     {
         .name = _("Endless Cream"),
         .description = COMPOUND_STRING("Slight HP recovery every turn."),
-        .aiRating = 6,
+        .aiRating = 8,
+    },
+
+    [ABILITY_LANDSCAPER] =
+    {
+        .name = _("Landscaper"),
+        .description = COMPOUND_STRING("Negates terrain effects."),
+        .aiRating = 5,
     },
 
 };

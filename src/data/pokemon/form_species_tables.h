@@ -2437,6 +2437,9 @@ static const u16 sMorpekoFormSpeciesIdTable[] = {
 #if P_FAMILY_CUFANT
 static const u16 sCopperajahFormSpeciesIdTable[] = {
     SPECIES_COPPERAJAH,
+#if P_MEGA_EVOLUTIONS
+    SPECIES_COPPERAJAH_MEGA,
+#endif
 #if P_GIGANTAMAX_FORMS
     SPECIES_COPPERAJAH_GMAX,
 #endif

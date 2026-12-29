@@ -3491,6 +3491,13 @@ u32 AbilityBattleEffects(enum AbilityEffect caseID, enum BattlerId battler, enum
                 effect++;
             }
             break;
+        case ABILITY_LANDSCAPER:
+            if (shouldAbilityTrigger)
+            {
+                BattleScriptCall(BattleScript_LandscaperActivates);
+                effect++;
+            }
+            break;
         default:
             break;
         }

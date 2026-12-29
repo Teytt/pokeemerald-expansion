@@ -535,6 +535,7 @@ extern const u8 BattleScript_MegaSolActivatesTwoTurnMove[];
 // custom battle scripts
 extern const u8 BattleScript_GravityPulseActivates[];
 extern const u8 BattleScript_EndlessCreamActivates[];
+extern const u8 BattleScript_LandscaperActivates[];
 
 // zmoves
 extern const u8 BattleScript_ZMoveActivateDamaging[];
