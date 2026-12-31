@@ -6403,7 +6403,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         OVERWORLD(
             sPicTable_RotomStereo,
             SIZE_32x32,
-            SHADOW_SIZE_M,
+            SHADOW_SIZE_L,
             TRACKS_FOOT,
             sAnimTable_Following,
             gOverworldPalette_RotomStereo,

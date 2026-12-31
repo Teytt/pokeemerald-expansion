@@ -144,6 +144,7 @@ enum BagCounts
     BAG_POKEBALLS_COUNT = 16,
     BAG_TMHM_COUNT = 64,
     BAG_BERRIES_COUNT = 46,
+    BAG_MEGASTONES_COUNT = 20,
 };
 
 // Number of facilities for Ranking Hall.
